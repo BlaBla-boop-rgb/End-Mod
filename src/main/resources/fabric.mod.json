@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "endreise",
+	"version": "${version}",
+	"name": "Endreise",
+	"description": "Minimap mit Weg zur nächsten Endstadt, unendliche Rakete und Respawnpunkt im End. Für den Einzelspieler.",
+	"authors": ["Luis"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"main": ["de.luis.endreise.Endreise"],
+		"client": ["de.luis.endreise.EndreiseClient"]
+	},
+	"mixins": ["endreise.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
